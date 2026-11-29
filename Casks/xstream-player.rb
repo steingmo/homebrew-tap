@@ -1,6 +1,6 @@
 cask "xstream-player" do
-  version "2.7.2"
-  sha256 "b44150746b658f42597fc0c658d271798c4bffdba6d69be6af0ab815a40aeee4"
+  version "2.7.3"
+  sha256 "96c3ba30c0e6cb26e8bcba8a963097f6beb8609e6e47ce4c59e845880a33ae3d"
 
   url "https://github.com/steingmo/xstream-player/releases/download/v#{version}/Xstream.zip"
   name "Xstream"
