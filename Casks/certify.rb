@@ -1,15 +1,15 @@
 cask "certify" do
-  version "1.2.0"
-  sha256 "d563dfa9bd48e73efc4e06e0a183e4e0b9cc80a1c0ab465a08eced7d0229f752"
+  version "4.3.0"
+  sha256 "ac61ee2b16f4cae1bec424aa868481cea8fa97da9c2c2ccb3ba80a86f2769bb8"
 
-  url "https://github.com/steingmo/certify/releases/download/v#{version}/Certify.zip"
+  url "https://github.com/steingmo/certify/releases/download/macos-#{version}/Certify.zip"
   name "Certify"
   desc "Let's Encrypt certificates with DNS-01 validation, PEM + PFX export"
   homepage "https://github.com/steingmo/certify"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://raw.githubusercontent.com/steingmo/certify/main/appcast.xml"
+    strategy :sparkle
   end
 
   auto_updates true
