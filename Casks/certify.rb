@@ -1,6 +1,6 @@
 cask "certify" do
-  version "4.5.2"
-  sha256 "e3e2ac2721cf5def9f3cc7fea68fed08b0f441cc2aee9c380fd279288c86be59"
+  version "4.5.3"
+  sha256 "957dd77e7d783f23e42097d12ec445d419a042025de333daa696e8ddcd1f55ab"
 
   url "https://github.com/steingmo/certify/releases/download/macos-#{version}/Certify.zip"
   name "Certify"
