@@ -1,6 +1,6 @@
 cask "kvf-player" do
-  version "1.3.3"
-  sha256 "c8ca184e577a38bedc4f03dd976e6fc4714f4eff193fe1293a0d9285dc594294"
+  version "1.3.4"
+  sha256 "982ac07f3c05a38d35c19be60cc4660c9f23254b8008def18d2b218db630d270"
 
   url "https://github.com/steingmo/kvf-player/releases/download/v#{version}/KVF.zip"
   name "KVF"
